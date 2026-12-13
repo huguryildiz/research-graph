@@ -747,6 +747,12 @@ the two limits that mean most reports are not one — is in
 [`SECURITY.md`](SECURITY.md). Release notes live in
 [`CHANGELOG.md`](CHANGELOG.md).
 
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146662.svg)](https://doi.org/10.5281/zenodo.25146662)
+
+Cite the [13 December 2026 snapshot](https://doi.org/10.5281/zenodo.25146663) to identify this exact archive. The [project DOI](https://doi.org/10.5281/zenodo.25146662) covers all versions.
+
 ## Licence
 
 MIT — see [`LICENSE`](LICENSE).
