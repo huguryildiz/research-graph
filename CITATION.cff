@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the software and the release or commit you used."
 type: software
 title: "research-graph: Verification and Provenance for Multi-Agent Research Workflows"
+doi: "10.5281/zenodo.25146662"
 authors:
   - family-names: "Yıldız"
     given-names: "Hüseyin Uğur"
